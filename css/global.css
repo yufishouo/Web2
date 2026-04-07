@@ -1,0 +1,67 @@
+/* css/global.css - Global Resets and Components */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Global Container */
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Footer Section */
+.footer-section {
+    padding: 60px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    margin-top: 40px;
+    width: 100%;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.footer-links a {
+    color: #a3a3a3;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-info p {
+    color: #717171;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.footer-info p a {
+    color: #717171;
+    text-decoration: underline;
+}
+
+.footer-info p a:hover {
+    color: #FAFAFA;
+}
+
+.footer-info .copyright {
+    margin-top: 16px;
+    color: #555;
+}
